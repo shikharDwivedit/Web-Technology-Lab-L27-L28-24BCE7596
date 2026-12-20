@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h2 class="login-title">Login</h2>
+
+
+    <form action="#login-success">
+      <div class="field">
+        <label for="username">Username</label>
+        <div class="control">
+          <i class="fa fa-user" aria-hidden="true"></i>
+          <input type="text" id="username" name="username" placeholder="Type your username" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="control">
+          <i class="fa fa-lock" aria-hidden="true"></i>
+          <input type="password" id="password" name="password" placeholder="Type your password" required>
+        </div>
+      </div>
+
+      <div class="forgot">
+        <a href="#forgot-sent">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="login-btn">LOGIN</button>
+    </form>
+
+    <div class="social-section">
+      <p class="helper-text">Or Sign Up Using</p>
+
+      <div class="socials">
+        <a href="#facebook-success" class="social facebook" aria-label="Sign up with Facebook">
+          <i class="fa fa-facebook"  aria-hidden="true"></i>
+        </a>
+
+        <a href="#twitter-success" class="social twitter" aria-label="Sign up with Twitter">
+          <i class="fa fa-twitter"  aria-hidden="true"></i>
+        </a>
+
+        <a href="#google-success" class="social google" aria-label="Sign up with Google">
+          <i class="fa fa-google" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="signup-section">
+      <p class="helper-text">Or Sign Up Using</p>
+      <a href="#signup-redirect" class="signup-link">SIGN UP</a>
+    </div>
+  </div>
+
+</body>
+</html>	
