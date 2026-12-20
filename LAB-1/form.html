@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Form</title>
+</head>
+<body>
+<h1> Student Registration Form </h1>
+  <form>
+    <fieldset>
+      <legend>Student Form</legend>
+
+      Name:
+      <input type="text" name="name"  placeholder="Enter full name" required><br><br>
+
+      Email:
+      <input type="email" name="email"  placeholder="example@gmail.com" required><br><br>
+
+      Age:
+      <input type="number" name="age"  placeholder="Enter your age" required><br><br>
+
+      Gender:
+      <input type="radio" name="gender" value="male" > Male
+      <input type="radio" name="gender" value="female"> Female
+      <input type="radio" name="gender" value="other"> Other
+      <br><br>
+
+      Favourite subject:
+      <select name="subject" required>
+	<option value="" selected disabled>Choose a subject</option>
+        <option>Math</option>
+        <option>Science</option>
+        <option>English</option>
+      </select>
+      <br><br>
+
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </fieldset>
+  </form>
+
+</body>
+</html>
